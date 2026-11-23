@@ -14,7 +14,7 @@ fixed without asking.
 
 | Level | Entries |
 |---|---|
-| [0. Genre and call](#0-genre-and-call) | [Know which genre you are writing](#know-which-genre-you-are-writing) · [Obey the call before anything else](#obey-the-call-before-anything-else) |
+| [0. Genre and call](#0-genre-and-call) | [Know which genre you are writing](#know-which-genre-you-are-writing) · [Obey the call before anything else](#obey-the-call-before-anything-else) · [Build the plan from the stage and your relation](#build-the-plan-from-the-stage-and-your-relation) |
 | [1. Verdict and calibration](#1-verdict-and-calibration) | [The first paragraph carries the verdict](#the-first-paragraph-carries-the-verdict) · [A rank is believed only when it is rationed and reproducible](#a-rank-is-believed-only-when-it-is-rationed-and-reproducible) · [Place the verdict phrase on your own ladder](#place-the-verdict-phrase-on-your-own-ladder) · [Your credentials calibrate, they do not impress](#your-credentials-calibrate-they-do-not-impress) · [Swap the candidate, not the words](#swap-the-candidate-not-the-words) |
 | [2. Evidence](#2-evidence) | [A claim the reader acts on needs a story only you could tell](#a-claim-the-reader-acts-on-needs-a-story-only-you-could-tell) · [Describe the research, and translate its currency](#describe-the-research-and-translate-its-currency) · [Say what the file cannot](#say-what-the-file-cannot) · [The close reader looks for what is missing](#the-close-reader-looks-for-what-is-missing) |
 | [3. Selection](#3-selection) | [Cut claims, not evidence](#cut-claims-not-evidence) · [No hedges; at most one real limitation](#no-hedges-at-most-one-real-limitation) · [Tailor the evidence, not the rank](#tailor-the-evidence-not-the-rank) · [Length follows evidence](#length-follows-evidence) |
@@ -81,6 +81,35 @@ body (Clore requires the Clore Scholars Programme); answer each question the for
 **Boundary.** Rules change every cycle; trust the call over `letter-types.md`.
 
 **Why.** Over-length pages go unread; a missing answer reads as an answer (`letter-types.md`).
+
+### Build the plan from the stage and your relation
+
+**Defect.** The letter follows one template whatever the stage and whoever writes: a PhD
+admission letter built like a coursework letter (grades and rank, no research episode), a
+postdoc letter recycled from admission (promise where the reader wants independence), a
+faculty letter that narrates projects instead of judging their significance, or a course
+instructor's letter stretched to sound like a research mentor's.
+
+**Cue.** Name the stage and the writer's relation, then put the letter's paragraphs beside
+the plan for that row in `letter-types.md` (*Structure by stage*, *Paragraph plans*,
+*Structure by relation*). Which unit carries the letter: observations, one episode, the
+candidate's own agenda, or criteria? Does it match the row? Is the length in the row's range?
+
+**Repair.** Reorder into the row's plan before any lower-level work. Fill a missing unit (the
+episode for a PhD letter, independence for a postdoc letter, the tier for a faculty letter)
+from the writer's evidence, or mark it as missing. When the writer's contact fits a lower row
+than the call (a course instructor writing for a PhD), use that row's plan and say what the
+letter covers, rather than borrow the higher row's shape.
+
+**Boundary.** The plans are defaults. A call's form or cap overrides them, and a writer with a
+reason for another order keeps it as long as the verdict stays in the first paragraph.
+
+**Why.** Readers at each stage look for a different unit: a research episode and the words
+"initiative" and "independent" at PhD admission [harchol-balter; manohar], the candidate's own
+ideas at the postdoc stage [sarabipour2021], the writer's own judgement of quality and impact
+rather than counts at the faculty stage [cra2025], and criteria at tenure [iu-pt]. Senior readers
+weight a long, detailed letter more [saudek2018]; a letter whose plan belongs to another stage
+leaves the reader's question unanswered (*The close reader looks for what is missing*).
 
 ---
 
@@ -158,8 +187,10 @@ rank is rationed, and record the rung in the ledger beside the rank. When a lett
 outruns its opening, raise the opening; when the opening outruns the evidence, lower the opening
 or find the evidence.
 
-**Boundary.** No published scale orders these phrases, and readers treat stock openings and
-closings as bookends that carry little. The ladder is the writer's own scale. Its value is that
+**Boundary.** No admissions office publishes a scale for these phrases. One CS reader lists four
+North American levels, from "I recommend" through "I strongly recommend" to "my strongest
+recommendation possible", with "would not recommend" below them [jatavallabhula]; readers
+otherwise treat stock openings and closings as bookends that carry little. The ladder is the writer's own scale. Its value is that
 a reader who sees several of this writer's letters, or one writer's letters side by side in a
 pool, sees a consistent signal. Never raise the rung to make up for missing evidence or a missing
 rank; the rank sentence is what the reader weighs.
@@ -385,8 +416,9 @@ perfunctory.
 **Cue.** Word count against the call's cap; every added paragraph must pass *Cut claims, not
 evidence*.
 
-**Repair.** Default ranges: 1.5–2 pages for admission, fellowship and postdoc letters, 2–3 for
-faculty letters, 2–4 for tenure. A short honest letter about one thing says so.
+**Repair.** Default ranges: about one page for coursework MSc, RA and REU letters; 1.5–2 pages
+for research-based admission, fellowship and postdoc letters; 2–3 for faculty letters; 2–4 for
+tenure (`letter-types.md`, *Structure by stage*). A short honest letter about one thing says so.
 
 **Boundary.** The call's cap overrides the default.
 

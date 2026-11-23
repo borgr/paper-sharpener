@@ -83,9 +83,12 @@ A single sentence or paragraph is a **quick fix**: cite the entry, propose the r
 If the letter lives in a synced repository (an Overleaf git clone), pull before reading and again
 before writing back: the writer often edits it in the browser between turns.
 
-Ask, unless already clear: what genre (`letter-types.md` Contents), for what call, read by whom
-(field, country), and the writer's relation to the candidate (advisor, prospective advisor,
-co-mentor, collaborator). Ask for the call text or the referee form if there is one, and note its
+Ask, unless already clear: what genre and stage (`letter-types.md` Contents), for what call, read
+by whom (field, country), and the writer's relation to the candidate (advisor, prospective
+advisor, co-mentor, senior author over a daily mentor, collaborator, course instructor, manager).
+When someone else drafted the letter (a PhD student, a postdoc), settle whose voice it is before
+any finding: the writer's own voice quoting the drafter, or a co-signed letter
+(`letter-types.md`, *Structure by relation*). Ask for the call text or the referee form if there is one, and note its
 cap for this session. When a read-only review is wanted, say so and skip the pulls and writes.
 
 **Read the template before the letter.** Classes differ: find where the candidate's names come
@@ -157,11 +160,12 @@ comes when its level is reached.
 
 Level 0 holds only problems that change what the letter *is*: the wrong genre stance, a call
 rule that would get it discarded or unread (over a hard cap, a referee question left
-unanswered). Names, addressees and template text are Step 2, never Level 0.
+unanswered), or a paragraph plan from another stage or relation (`letter-types.md`,
+*Structure by stage*). Names, addressees and template text are Step 2, never Level 0.
 
 | Level | Asks | Entries |
 |---|---|---|
-| 0 Genre and call | Right stance? A hard call rule broken? | *Know which genre…*, *Obey the call…* |
+| 0 Genre and call | Right stance? A hard call rule broken? Does the paragraph plan fit the stage and the writer's relation? | *Know which genre…*, *Obey the call…*, *Build the plan from the stage…* |
 | 1 Verdict and calibration | Does paragraph 1 carry the verdict? Is the rank rationed and reproducible? Does the opening phrase sit on the rung the rank earns? Does the writer paragraph calibrate? Would the verdict survive the swap test? | *The first paragraph…*, *A rank is believed…*, *Place the verdict phrase…*, *Your credentials calibrate…*, *Swap the candidate…* |
 | 2 Evidence | Do the claims the reader acts on have stories only the writer could tell? Is the research described and translated? Is anything the genre expects missing? | *A claim the reader acts on…*, *Describe the research…*, *Say what the file cannot*, *The close reader…* |
 | 3 Selection | Weak claims diluting strong ones? Hedges, negatives, faint praise? Tailoring real? Length earned? | *Cut claims, not evidence*, *No hedges…*, *Tailor the evidence…*, *Length follows evidence* |
@@ -277,8 +281,9 @@ sentence and pool level in the ledger. Offer the next level down if findings rem
    - the genre's expected items from `letter-types.md`, and which the writer cannot assess;
    - at most one real limitation, for a junior candidate, if the writer wants one.
    A claim without evidence does not enter the draft; ask for the evidence or drop the claim.
-4. **Scaffold, then draft.** Before any prose, put the inventory into the template as comments,
-   one block per paragraph: what is known (with sources) and what is missing, marked by who must
+4. **Scaffold, then draft.** Pick the paragraph plan for the stage and the writer's relation
+   (`letter-types.md`, *Paragraph plans* and *Structure by relation*). Before any prose, put the
+   inventory into the template as comments, one block per paragraph of that plan: what is known (with sources) and what is missing, marked by who must
    supply it (the writer, the candidate). The writer fills gaps in the file they already edit.
    Then draft into the template in the order: relationship and verdict; evidence paragraphs; the
    one tailored paragraph for the call; the limitation if any; the closing verdict. Use the

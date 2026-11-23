@@ -16,7 +16,124 @@ Say which section you borrowed from.
 |---|---|---|
 | Recommendation | Advocate and rank | [PhD and MSc admission](#phd-and-msc-admission) · [When the writer is not the supervisor](#when-the-writer-is-not-the-supervisor) · [Research engineer, staff and pre-doctoral positions](#research-engineer-staff-and-pre-doctoral-positions) · [Industry PhD fellowships](#industry-phd-fellowships) · [Foundation and government fellowships](#foundation-and-government-fellowships) · [Israeli calls](#israeli-calls) · [Postdoc positions](#postdoc-positions) · [Faculty jobs](#faculty-jobs) |
 | Evaluation | Assess at arm's length | [Tenure, promotion and external review](#tenure-promotion-and-external-review) |
+| Structure | Paragraph plans by stage and relation | [Structure by stage](#structure-by-stage) · [Paragraph plans](#paragraph-plans) · [Structure by relation](#structure-by-relation) · [Weak, average and strong](#weak-average-and-strong) |
 | Other | Short stance notes | [Sponsor and host letters](#sponsor-and-host-letters) · [Visa expert letters](#visa-expert-letters) · [Award endorsements](#award-endorsements) · [Industry references](#industry-references) |
+
+---
+
+## Structure by stage
+
+The genres share a skeleton (relationship, verdict, evidence, calibration, close), but what
+carries the letter changes with the stage. Choose the plan from the stage and the writer's
+relation before drafting or criticizing paragraphs; *Build the plan from the stage and your
+relation* in `letter-guide.md` holds the rule.
+
+| Stage | The reader's question | What carries the letter | Stories | Length | Rank convention |
+|---|---|---|---|---|---|
+| Pre-doc, RA, REU, summer research | Will they learn fast and be good to work with? | Concrete observations of how they learn and work | None needed; observations suffice | ~1 page | Against students you have taught or hosted |
+| MSc (coursework) | Are they prepared? | Sized class rank and what they mastered | None | ~1 page | Percentile in a class of stated size; the rank counts more than the prose [mcauley] |
+| MSc (thesis), Israeli or European PhD after an MSc | Can they finish a thesis and grow into research? | The thesis or project and their share of it | One episode | 1–2 pages; Israeli letters often run one page *(observed, not sourced)* | Against MSc students you have supervised |
+| US PhD from undergraduate | Can they do sustained, independent, original research? | One research episode: problem, their own contribution, outcome | One compact episode, not several; 80 and 124 words in the two standard samples [harchol-balter; manohar] | 1.5–2 pages; two pages read stronger than one [guo; jatavallabhula] | Sized pool of undergraduates, or against current PhD students [harchol-balter] |
+| PhD fellowship | Is this one of the best students at this stage, with a research future? | The student's own ideas and independence, mapped to the call's criteria | One or two | ≤2 pages (NSF cap) [nsf-grfp] | Against peers at the same stage; no named students (NSF) |
+| Postdoc | Will they be productive and independent at once? | Thesis contributions in detail, their share, ideas they originated | One or two, as evidence of independence | 1–2 pages; under one reads as lack of interest [sarabipour2021] | Against your past students and postdocs |
+| Faculty | Are they among the best of the cohort, and will they build a program? | Your own reading of significance, then vision, independence from you, mentoring, teaching | Few; argument over anecdote | 2–3 pages | Tier ("would hire here") and the institution's cohort [mitzenmacher]; named peers are common in CS but criticized as lazy and biased [tait2020; stride] |
+| Tenure, external review | Does the record meet this institution's bar? | Criteria in the charge letter, one by one | None; organized by criteria | 2–4 pages | Against peers at the same stage and the best in the field [iu-pt] |
+
+Three gradients run down the table. Length grows. The core unit moves from observation, to one
+episode, to the candidate's own agenda, to criteria. Comparisons move from a sized pool to placement within
+the field, and naming people stays contested at every stage: NSF forbids naming students
+[nsf-grfp], and STRIDE and Tait advise against it [stride; tait2020]. A letter that uses the plan of another row is the most common structural defect:
+a PhD-admission letter built like a coursework MSc letter (rank and grades, no episode), or a
+postdoc letter recycled from admission (promise where the reader wants evidence of
+independence).
+
+## Paragraph plans
+
+One line per paragraph, in order. These are defaults; the call's form overrides them.
+
+**US PhD admission (research mentor).**
+1. Verdict and relation: how you know the student, how long, in what role, and how closely
+   (weekly meetings, code you read). The verdict phrase on your ladder.
+2. Calibration: a sized pool and the student's place in it, in bold. A short note on your
+   pool helps readers who do not know you (how many students, where they went).
+3. The research episode: the problem in plain words, what the student did on their own, how,
+   and the outcome (paper, venue, status, author position).
+4. The traits that episode shows, named in the words committees look for (initiative,
+   independence, research potential), each pinned to a detail of the episode.
+5. What the file cannot show: a blip explained, unpublished work, research done alongside a
+   job or heavy course load.
+6. Optional: collaboration or communication, with one example. Cut it before padding it.
+7. Close: the verdict again, and a tier if true ("I would admit them to my own group").
+
+**Coursework MSc, RA, REU.** Relation and verdict; the course or role, with what made it hard;
+the sized rank; one or two observations of how they work (questions asked, a project beyond
+the assignment); close. One page.
+
+**PhD fellowship.** Relation, and how much you helped with the proposal (NSF asks); the
+student's research and its originality in the student's terms; independence and leadership
+with evidence; each call criterion (NSF: Intellectual Merit and Broader Impacts) answered
+from what the student already does; peer placement; close. Read the student's statements so
+the letter agrees without repeating them [nsf-grfp].
+
+**Postdoc.** Relation and verdict; thesis contributions in technical detail and the
+candidate's share; ideas they originated and setbacks they handled; skills they bring to the
+host; mentoring; comparison with your past students or postdocs; a forecast no stronger than
+the verdict. For fellowships, add whether the proposed project is feasible and whether they
+can carry it [sarabipour2021].
+
+**Faculty.** Verdict up front with a tier; one or two signature contributions with your own
+reading of why they matter, said differently from the candidate's statement; the research
+vision and its independence from you; mentoring and teaching with evidence; cohort comparison;
+your credentials; close with the tier again.
+
+**Tenure.** Your expertise; your relation to the candidate (none, or what it was); the
+institution's criteria restated; research against those criteria, with field norms explained
+for outsiders; teaching and service if asked; a verdict in the charge's own terms [iu-pt].
+
+## Structure by relation
+
+The relation changes the plan more than the genre does at the admission stage.
+
+- **Research mentor or advisor.** The full plan. Expected to write; a missing advisor letter
+  is a red flag [kothari]. Read as the most biased writer, so the rank and the independence
+  evidence carry the letter [mitzenmacher].
+- **Senior author whose student or postdoc supervised the work day to day.** Write in your own
+  voice and say in the first paragraph who supervised daily. Quote the daily mentor's sized
+  comparison as a second, independent rank; CS readers report such quotes working well and
+  recommend them when a senior student supervised the work [kothari; jatavallabhula]. Co-sign instead only when the text stays mostly the mentor's, or when the mentor
+  should get visible credit and writes no letter of their own. A co-signed letter is one
+  letter and should say who saw what. A direct mentor may co-sign, and the signer should not
+  take credit for a letter they did not write [sarabipour2021].
+- **Collaborator who is not the supervisor.** See [When the writer is not the
+  supervisor](#when-the-writer-is-not-the-supervisor). Cover what the advisor did not see.
+- **Course instructor only.** Course context and sized rank, then the one thing beyond the
+  grade: a question in office hours, a project beyond the assignment [eisner; grubb]. For a
+  PhD application this letter rarely suffices on its own; say so to the candidate rather than
+  stretch it [eisner; mcauley]. The strong course letters become research letters [manohar].
+- **Industry manager writing for an academic program.** Weighted below academic writers; it
+  counts when the work was research-like and the manager can judge the candidate's decisions.
+  Lead with what they designed and decided, not with deliverables [guo; harchol-balter].
+- **Form plus letter.** When a form carries the ratings (Hertz, Cambridge, SLOE), the letter
+  supplies the evidence behind the boxes and stays within the cap [hertz; cambridge].
+
+## Weak, average and strong
+
+Anatomy at the admission stage, where the contrast is clearest.
+
+- **Weak (counts for zero).** The transcript in prose: grade, class rank, attendance,
+  "conscientious". CMU readers mark it D.W.I.C., "Did Well In Class" [harchol-balter]. Also
+  the adjective letter with no comparison and no example [ernst], and the one-paragraph letter,
+  which reads as doubt even when warm [stride].
+- **Average.** Specific about the role and even ranked, but built on effort words
+  ("hard-working", "industrious", "punctual") and with no research. In economics job-market
+  letters, more effort words went with fewer early-career publications and more ability words
+  with more [hirtle-kovner].
+- **Strong.** One research episode showing initiative and independence, the trait words
+  committees circle tied to that episode, a sized rank, and a placement or tier sentence
+  ("would admit to my group without hesitation") [manohar; harchol-balter].
+
+The step from average to strong is evidence of research behavior, not more adjectives. Readers
+decode what is missing as well as what is said (*The close reader looks for what is missing*).
 
 ---
 
@@ -40,7 +157,8 @@ preparation.
 **Grids.** US portals pair the letter with a ratings grid (Top 1/5/10/25/50%). The grid and
 the letter must agree: a "top 1%" box needs the letter to justify it.
 
-**Length.** 1–2 pages. Oxford: 500–1,000 words is typical, not a cap.
+**Length.** 1–2 pages for a research letter; US readers find two pages stronger than one
+[guo]. Cambridge: 500–1,000 words is typical, not a cap. Plan: see [Paragraph plans](#paragraph-plans).
 
 **Pitfalls.** Transcript restatement; mail-merge errors; famous writers who barely know the
 student; for Europe, unqualified praise; for the US, a reserved letter without an explicit rank.
@@ -187,7 +305,10 @@ independent, high-impact program, attract students and funding, and teach?
 
 **Named peers.** CS letters often name peers ("comparable to X and Y when they were on the
 market"). Do so only when you know them well and the comparison is fair and favorable;
-otherwise compare against a defined pool.
+otherwise compare against a defined pool. The practice is contested. Guidance for academic
+letters advises against naming individuals [stride], and a physicist who receives such
+requests calls them lazy and biased, preferring "would I support this at my own institution?"
+[tait2020]. When a committee asks for named comparisons, answer; otherwise prefer the pool.
 
 **Length.** 2–3 pages.
 
