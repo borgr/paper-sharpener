@@ -167,7 +167,7 @@ unanswered), or a paragraph plan from another stage or relation (`letter-types.m
 |---|---|---|
 | 0 Genre and call | Right stance? A hard call rule broken? Does the paragraph plan fit the stage and the writer's relation? | *Know which genre…*, *Obey the call…*, *Build the plan from the stage…* |
 | 1 Verdict and calibration | Does paragraph 1 carry the verdict? Is the rank rationed and reproducible? Does the opening phrase sit on the rung the rank earns? Does the writer paragraph calibrate? Would the verdict survive the swap test? | *The first paragraph…*, *A rank is believed…*, *Place the verdict phrase…*, *Your credentials calibrate…*, *Swap the candidate…* |
-| 2 Evidence | Do the claims the reader acts on have stories only the writer could tell? Is the research described and translated? Is anything the genre expects missing? | *A claim the reader acts on…*, *Describe the research…*, *Say what the file cannot*, *The close reader…* |
+| 2 Evidence | Do the claims the reader acts on have stories only the writer could tell? Is the research described and translated, and does each signature contribution end on what changed because of it? Is anything the genre expects missing? | *A claim the reader acts on…*, *Describe the research…*, *Say what changed…*, *Say what the file cannot*, *The close reader…* |
 | 3 Selection | Weak claims diluting strong ones? Hedges, negatives, faint praise? Tailoring real? Length earned? | *Cut claims, not evidence*, *No hedges…*, *Tailor the evidence…*, *Length follows evidence* |
 | 4 Voice | All claims traceable? Generic paragraphs? Culture calibration? | *Keep the letter yours*, *Explicit for American readers…* |
 | 5 Sentences | Shared guide, entries listed in `letter-guide.md` §5 | `writing-guide.md` |

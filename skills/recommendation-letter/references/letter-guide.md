@@ -16,7 +16,7 @@ fixed without asking.
 |---|---|
 | [0. Genre and call](#0-genre-and-call) | [Know which genre you are writing](#know-which-genre-you-are-writing) · [Obey the call before anything else](#obey-the-call-before-anything-else) · [Build the plan from the stage and your relation](#build-the-plan-from-the-stage-and-your-relation) |
 | [1. Verdict and calibration](#1-verdict-and-calibration) | [The first paragraph carries the verdict](#the-first-paragraph-carries-the-verdict) · [A rank is believed only when it is rationed and reproducible](#a-rank-is-believed-only-when-it-is-rationed-and-reproducible) · [Place the verdict phrase on your own ladder](#place-the-verdict-phrase-on-your-own-ladder) · [Your credentials calibrate, they do not impress](#your-credentials-calibrate-they-do-not-impress) · [Swap the candidate, not the words](#swap-the-candidate-not-the-words) |
-| [2. Evidence](#2-evidence) | [A claim the reader acts on needs a story only you could tell](#a-claim-the-reader-acts-on-needs-a-story-only-you-could-tell) · [Describe the research, and translate its currency](#describe-the-research-and-translate-its-currency) · [Say what the file cannot](#say-what-the-file-cannot) · [The close reader looks for what is missing](#the-close-reader-looks-for-what-is-missing) |
+| [2. Evidence](#2-evidence) | [A claim the reader acts on needs a story only you could tell](#a-claim-the-reader-acts-on-needs-a-story-only-you-could-tell) · [Describe the research, and translate its currency](#describe-the-research-and-translate-its-currency) · [Say what changed because of the work](#say-what-changed-because-of-the-work) · [Say what the file cannot](#say-what-the-file-cannot) · [The close reader looks for what is missing](#the-close-reader-looks-for-what-is-missing) |
 | [3. Selection](#3-selection) | [Cut claims, not evidence](#cut-claims-not-evidence) · [No hedges; at most one real limitation](#no-hedges-at-most-one-real-limitation) · [Tailor the evidence, not the rank](#tailor-the-evidence-not-the-rank) · [Length follows evidence](#length-follows-evidence) |
 | [4. Voice](#4-voice) | [Keep the letter yours](#keep-the-letter-yours) · [Explicit for American readers, not effusive](#explicit-for-american-readers-not-effusive) |
 | [5. Sentences and words](#5-sentences-and-words) | Pointers into the shared guide |
@@ -125,7 +125,9 @@ the candidate, how long and how closely, (b) how strong the endorsement is, (c) 
 most specific reason? Is anything in it negative?
 
 **Repair.** Relationship in one clause, then the verdict with its calibrated rank if one
-exists, then the sharpest piece of evidence. Nothing negative in the first paragraph. The
+exists, then the sharpest piece of evidence. For faculty, senior postdoc, tenure and award letters, the
+verdict may be a standing claim ("one of the leading voices on X") when the letter goes on to
+prove it; pair it with the rank or tier, at the opening or at the close. Nothing negative in the first paragraph. The
 close reader gets the full case below.
 
 **Boundary.** In evaluative genres the verdict is an assessment, stated as plainly, but not
@@ -138,7 +140,8 @@ timed-letters]. A mild negative persuades only when it comes after the positives
 ### A rank is believed only when it is rationed and reproducible
 
 **Defect.** The letter ranks without a pool ("top 1%"), hedges the rank ("one of the
-better"), ranks against celebrities or the whole field, or gives the same top rank the writer
+better"), ranks against celebrities or ranks the candidate within a whole field ("the third
+best young researcher in X"), or gives the same top rank the writer
 gave others this cycle. Or it has no rank at all for a candidate who deserves one.
 
 **Cue.** Find the rank sentence. Does it name the pool, its size and a time window? Is it
@@ -157,12 +160,21 @@ admitted, hired or funded, such as the program's past fellows) is the opposite o
 comparison: the reader knows the scale exactly. Use it when the writer knew them at the same
 stage, limit it to named dimensions ("mentorship and execution"), say what the writer values in
 them, and look up that each really held the position.
+A standing claim is not a rank: "one of the leading voices on X" places the candidate in a
+community the reader can check, not in an ordering. It belongs in faculty, senior postdoc,
+tenure and award letters when there is evidence the reader can check (invited keynotes, the method others
+adopted, being asked to write the survey or run the workshop); see *Say what changed because
+of the work*. The bigger X is, the more the claim says and the more evidence it needs. When the
+honest X is no wider than the thesis topic, lead with the rank and keep the standing claim for
+the contribution paragraph ("her paper is the reference on Z").
 
 **Why.** The rare explicit placement carries the outcome effect [hirtle-kovner].
 Forced-choice ranks inflate until they stop discriminating — in emergency-medicine standardized
 letters 58% of applicants sat in the top two of four bins [sloe-inflation; shappell2024] — as
 cheap-talk theory predicts [kartik2007; chan2007]. Time-bounded, sized superlatives beat broad
-cohort ranks [fortnow]; famous-name comparisons backfire [leiter-thread].
+cohort ranks [fortnow]; famous-name comparisons and unsupported field-wide superlatives
+("the best of his generation") backfire [leiter-thread]. Tenure and award guidance asks for
+standing in and impact on the field, with proof [iu-pt; buffalo-awards].
 
 ### Place the verdict phrase on your own ladder
 
@@ -296,6 +308,33 @@ committees (Rothschild, Clore, Azrieli, tenure); translate for the reader the ca
 **Why.** Hiring rests on the top one or two papers and the candidate's role in them
 [cra2015]; conferences are archival in CS [cra1999]; students blur venue status and readers
 notice [krishnamurthi]; software needs impact stated [puebla2024].
+
+### Say what changed because of the work
+
+**Defect.** A signature contribution is described (problem, method, venue, role) but the
+letter never says what is different in the field because of it. Or the impact is asserted
+("highly influential", "a major contribution") with nothing a reader could check.
+
+**Cue.** For each signature contribution, find the sentence that answers "and so?". Is it of a
+kind the reader can verify: priority, adoption, a practice that changed, a line of work that
+others joined? Is that sentence in the writer's own words, not the candidate's statement?
+
+**Repair.** End each contribution paragraph on one impact sentence, with its sign of adoption:
+- priority: "she was the first to show that …";
+- creation: "the benchmark she built is now used by [named groups / N papers / a shared task]";
+- initiation: "she started the workshop / line of work that [who] now publish in";
+- correction: "she showed the standard assumption that … was wrong, and [who] changed …";
+- counterfactual: "without this work, we would still …".
+For faculty letters, say in a clause which part was the candidate's idea and not the advisor's.
+
+**Boundary.** Early-career letters (admission, most postdocs) give impact as promise: "already
+used by", "picked up by", with one concrete sign; never invent adoption to fill the sentence.
+"First to" needs a check against the literature; a wrong priority claim is a fact error.
+
+**Why.** Hiring and tenure weigh the top one or two works by their impact, not their count
+[cra2015; cra2025]; evaluator guidance asks for the impact of contributions on the field, with
+proof, and says a publication list is not evidence of impact [buffalo-awards; iu-pt];
+software needs adoption stated [puebla2024].
 
 ### Say what the file cannot
 

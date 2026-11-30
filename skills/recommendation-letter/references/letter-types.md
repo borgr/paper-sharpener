@@ -81,8 +81,10 @@ host; mentoring; comparison with your past students or postdocs; a forecast no s
 the verdict. For fellowships, add whether the proposed project is feasible and whether they
 can carry it [sarabipour2021].
 
-**Faculty.** Verdict up front with a tier; one or two signature contributions with your own
-reading of why they matter, said differently from the candidate's statement; the research
+**Faculty.** Verdict up front with a tier, or a standing claim ("one of the leading voices on
+X") the letter then proves; one or two signature contributions with your own reading of why
+they matter, said differently from the candidate's statement, each ending on what changed
+because of it; the research
 vision and its independence from you; mentoring and teaching with evidence; cohort comparison;
 your credentials; close with the tier again.
 
@@ -275,7 +277,8 @@ be on a path to faculty or research leadership?
 
 **Expected items.** Thesis contributions in technical detail and the candidate's share of
 multi-author work; independence (ideas originated, direction needed, setbacks handled);
-transferable skills; mentoring of juniors; a comparison with your past students or postdocs; a
+transferable skills; mentoring of juniors; impact as promise (who already uses the work), not
+field standing; a comparison with your past students or postdocs; a
 closing forecast of where the candidate will be in a few years, tied to evidence in the letter
 and no stronger than the letter's verdict.
 
@@ -300,7 +303,10 @@ independent, high-impact program, attract students and funding, and teach?
   department the candidate fits ("I would hire her here").
 - A comparison with the cohort on the market at the same stage.
 - The research vision and its independence from the advisor's agenda.
-- One or two signature contributions with their impact and the candidate's role.
+- One or two signature contributions with their impact and the candidate's role: what changed
+  because of each (first to, adopted by, started), with a sign the reader can check.
+- Where the evidence carries it, the candidate's standing in the area, sized honestly (a
+  community, not a thesis topic).
 - Mentoring and teaching.
 
 **Named peers.** CS letters often name peers ("comparable to X and Y when they were on the
