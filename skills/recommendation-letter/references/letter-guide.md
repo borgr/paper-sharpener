@@ -17,7 +17,7 @@ fixed without asking.
 | [0. Genre and call](#0-genre-and-call) | [Know which genre you are writing](#know-which-genre-you-are-writing) · [Obey the call before anything else](#obey-the-call-before-anything-else) · [Build the plan from the stage and your relation](#build-the-plan-from-the-stage-and-your-relation) |
 | [1. Verdict and calibration](#1-verdict-and-calibration) | [The first paragraph carries the verdict](#the-first-paragraph-carries-the-verdict) · [A rank is believed only when it is rationed and reproducible](#a-rank-is-believed-only-when-it-is-rationed-and-reproducible) · [Place the verdict phrase on your own ladder](#place-the-verdict-phrase-on-your-own-ladder) · [Your credentials calibrate, they do not impress](#your-credentials-calibrate-they-do-not-impress) · [Swap the candidate, not the words](#swap-the-candidate-not-the-words) |
 | [2. Evidence](#2-evidence) | [A claim the reader acts on needs a story only you could tell](#a-claim-the-reader-acts-on-needs-a-story-only-you-could-tell) · [Describe the research, and translate its currency](#describe-the-research-and-translate-its-currency) · [Say what changed because of the work](#say-what-changed-because-of-the-work) · [Say what the file cannot](#say-what-the-file-cannot) · [The close reader looks for what is missing](#the-close-reader-looks-for-what-is-missing) |
-| [3. Selection](#3-selection) | [Cut claims, not evidence](#cut-claims-not-evidence) · [No hedges; at most one real limitation](#no-hedges-at-most-one-real-limitation) · [Tailor the evidence, not the rank](#tailor-the-evidence-not-the-rank) · [Length follows evidence](#length-follows-evidence) |
+| [3. Selection](#3-selection) | [Cut claims, not evidence](#cut-claims-not-evidence) · [No hedges; include a limitation only when it earns its place](#no-hedges-include-a-limitation-only-when-it-earns-its-place) · [Tailor the evidence, not the rank](#tailor-the-evidence-not-the-rank) · [Length follows evidence](#length-follows-evidence) |
 | [4. Voice](#4-voice) | [Keep the letter yours](#keep-the-letter-yours) · [Explicit for American readers, not effusive](#explicit-for-american-readers-not-effusive) |
 | [5. Sentences and words](#5-sentences-and-words) | Pointers into the shared guide |
 | [Mechanics](#mechanics) | [Template residue and names](#template-residue-and-names) — fixed without asking, never a lead finding |
@@ -58,14 +58,20 @@ what each reverses.
 **Repair.** Recommendation (admission, fellowship, postdoc, faculty job) advocates and ranks.
 Evaluation (tenure, promotion, external review) assesses against the requesting
 institution's standard, at arm's length, answering every question asked. Sponsor or host
-letters (Azrieli, MSCA) commit resources and a mentoring plan. Visa expert letters map
-evidence to the regulatory criteria. Award endorsements attest to contribution.
+letters (Azrieli, MSCA) commit resources and a mentoring plan. Grant letters split in two:
+an **NSF letter of collaboration** states intent and committed resources only, with no
+praise or evaluation of the PI (praise can trigger return without review [nsf-pappg]);
+a **letter of support or cooperation** (NIH, DFG external partner, BSF, foundation grants)
+argues complementarity, prior synergy and concrete work-plan commitments rather than ranking
+the PI. Visa expert letters map evidence to the regulatory criteria. Award endorsements attest
+to contribution.
 
 **Boundary.** Most letters are recommendations; ask only when the request does not say.
 
-**Why.** Four genres reverse defaults that hold for the rest; a tenure letter hedged like a
-recommendation reads as negative, and an advocacy letter in a tenure file reads as
-conflicted (`letter-types.md`).
+**Why.** Five genres reverse defaults that hold for the rest: a tenure letter hedged like a
+recommendation reads as negative, an advocacy letter in a tenure file reads as conflicted,
+and praise inside an NSF letter of collaboration violates the solicitation rule [nsf-pappg]
+(`letter-types.md`).
 
 ### Obey the call before anything else
 
@@ -155,6 +161,10 @@ rank; never write a middling one.
 
 **Boundary.** Do not ration below the truth: in an inflated field, a strict writer who gives
 no rank hurts their own students. The base rate is what lets the reader correct for it.
+When writing for **two strong candidates applying to the same program or search**, keep
+confidentiality between them, never compare them in prose, never give both the exact same
+singular superlative, and **orthogonalize their axes** (anchor each letter on a distinct
+dimension of strength so the committee reads them as complements rather than substitutes).
 A comparison with named people the reader already knows how to rate (people the committee
 admitted, hired or funded, such as the program's past fellows) is the opposite of a celebrity
 comparison: the reader knows the scale exactly. Use it when the writer knew them at the same
@@ -244,14 +254,21 @@ where it does not bear on the role.
 **Cue.** The swap test: rewrite the rank sentence and the three strongest descriptors for a
 candidate of another group with the same record; would you write them the same? Check that
 at least one ability or originality word ("creative", "original", "a scientist") is present
-and earned. Scan for family, appearance, health, age.
+and earned. When an effort/grindstone word ("hardworking", "diligent", "conscientious")
+appears, ask whether it describes compliance or self-directed **research grit** (pushing
+through a real scientific setback). Scan for family, appearance, health, age.
 
-**Repair.** Give the same rank and the same kind of words to the same record. Pair effort
-with what it achieved. Remove personal details that do not bear on the role.
+**Repair.** Give the same rank and the same kind of words to the same record. When an effort
+word hides real persistence through a setback, replace the adjective with the setback,
+diagnosis and outcome rather than deleting the persistence point; when it describes mere
+compliance ("always on time", "followed instructions"), cut it. Remove personal details that
+do not bear on the role. When explaining a medical, mental-health or personal interruption at
+the candidate's request, agree on the wording with them and keep it functional ("a documented
+medical interruption") rather than naming a diagnosis.
 
 **Boundary.** Effort words are fine beside ability claims. Word-list ratios are advisory and
 are never reported as "no bias". Personal context the candidate asked you to explain (a gap,
-a hardship) belongs.
+a hardship) belongs in functional form.
 
 **Why.** The largest group gaps sit in the top verdict itself — women 18% less likely to get a
 "top department" recommendation in econ letters [hirtle-kovner]; half as likely to get an
@@ -271,22 +288,33 @@ challenging bug, she persisted and solved it").
 
 **Cue.** List the claims a committee would act on: the rank and the two or three headline
 traits. For each, is there a story or a calibrating number? Does each story hold a detail
-only the writer could know — a date, a decision, a disagreement, what surprised them?
+only the writer could know — a date, a decision, a disagreement, what surprised them? In a
+PhD admission or early-career fellowship letter that shows only smooth success or spark, check
+whether anything shows **research grit** — how the candidate handles a dead end, ambiguity,
+or finishing an unglamorous piece on their own.
 
 **Repair.** Two or three stories, each tied to a claim. Show the consequence in others'
 behavior ("labmates asked him to train the group in giving talks"). Prefer the typical story
 to the most dramatic one, and say it was typical. Numbers only when they calibrate: pool size,
-rank, acceptance rate, adoption.
+rank, acceptance rate, adoption. For a PhD admission letter with no persistence evidence,
+prompt once for a setback-and-recovery detail inside the research episode (diagnosing a failed
+experiment, rebounding from a rejection, finishing a hard benchmark unprompted).
 
 **Boundary.** Not every adjective needs a story; the claims the reader acts on do. One story
-per such claim is enough; a second on the same claim adds length, not evidence. Where
-contact was thin, write a shorter letter with one sourced observation and say what it
-covers; do not stretch thin contact into narrative.
+per such claim is enough; a second on the same claim adds length, not evidence. One strong
+research episode often proves both originality and research grit — never force two separate
+stories, do not prompt again when persistence is already shown (e.g., sustaining research
+output alongside full-time work or heavy load), and do not demand grit stories at the faculty
+or tenure stage (where a publication record already proves completion). Where contact was
+thin, write a shorter letter with one sourced observation and say what it covers; do not
+stretch thin contact into narrative.
 
 **Why.** Specific examples raised ratings and writer credibility; numeric data alone did not
-[knouse1983]. Vivid but non-diagnostic detail persuades beyond its information
-[dana2013], hence typical over dramatic. Generic fluency reads as machine-written and is
-marked down [preiksaitis2023]. Shared guide: *Examples are easier than abstractions*.
+[knouse1983]. Unstructured letters add little over GPA and test scores for grades, but carry
+unique incremental validity for PhD persistence and degree attainment [kuncel2014]. Vivid but
+non-diagnostic detail persuades beyond its information [dana2013], hence typical over dramatic.
+Generic fluency reads as machine-written and is marked down [preiksaitis2023]. Shared guide:
+*Examples are easier than abstractions*.
 
 ### Describe the research, and translate its currency
 
@@ -300,7 +328,10 @@ author-order convention?
 
 **Repair.** "The paper, accepted at [venue] (the field's main peer-reviewed venue, [rate]% acceptance
 that year), is co-first-authored; she designed the evaluation and ran every experiment."
-For software: who uses it, what it enabled, one number with its source.
+For software: who uses it, what it enabled, one number with its source. When a major
+project ended in a **null result or was scooped**, do not hide it: state why the hypothesis
+was sound, how the candidate diagnosed the dead end cleanly (without sunk-cost clinging),
+and how they pivoted — often stronger evidence of research maturity than a routine paper.
 
 **Boundary.** CS readers need less translation than university-wide or foundation
 committees (Rothschild, Clore, Azrieli, tenure); translate for the reader the call names.
@@ -400,32 +431,45 @@ dilute.
 lowered support while moderate ones raised it [obermaier-koch]; non-diagnostic detail
 dilutes [nisbett1981]. Shared guide: *Kill your darlings, cut unless serving the story*.
 
-### No hedges; at most one real limitation
+### No hedges; include a limitation only when it earns its place
 
 **Defect.** Hedges about ability or potential ("might", "seems", "hopefully", "could become",
 "I hope my guidance helped"), scattered negatives ("although she can be stubborn"), undercutting
-asides ("grades are not everything"), or faint praise as the strongest descriptor
-("competent", "solid", "can do the job").
+asides ("grades are not everything"), faint praise as the strongest descriptor
+("competent", "solid", "can do the job"), a limitation volunteered only to sound "balanced",
+or an emphatic private-call invitation on a thin letter ("please call my cell directly to
+discuss X", read as a coded warning — unlike routine "feel free to contact me").
 
 **Cue.** Mark every hedge, negative or minimal-assurance phrase attached to the candidate.
-`letter_check.py` finds the lexical ones.
+`letter_check.py` finds the lexical ones. For any limitation in the draft, ask: does the
+committee already see this in the file, is it an unmistakable mentoring note they will meet
+immediately, or did the call/genre ask for it? If none of the three holds, flag it.
 
-**Repair.** State what you know directly; delete what you would not stand behind. At most one
-limitation, real, mild and specific, placed late and framed as growth with evidence that it
-is improving — and only for junior candidates. Never invent one, and never pass on one you
-only heard about: the reader takes the letter as testimony, so a limitation is something you
-observed.
+**Repair.** State what you know directly; delete what you would not stand behind. Never
+volunteer an invisible flaw solely for "plausibility" or "balance". Include a limitation
+only in three cases:
+1. **Already visible in the dossier** (a grade blip, publication gap, slow start): give brief
+   factual context and concrete evidence of subsequent trajectory.
+2. **"Care and feeding" for an unmistakable trait** on a high-ceiling candidate [krishnamurthi]
+   (e.g., blunt in meetings, needs autonomy): frame as how to get their best work, not as a
+   defect.
+3. **Evaluative genres or explicit prompts** (tenure review, UK/Marshall norms, or a form box
+   asking for areas of growth).
 
-**Boundary.** Removing a hedge strengthens a claim, and the claim belongs to the writer: ask,
-never strip silently. Evaluative genres state real limitations plainly. Senior candidates
-(faculty, tenure files) get no volunteered limitation unless asked.
+When a limitation belongs, place it late, base it on direct observation (never hearsay), never
+undercut the core requirement of the role, and pair it with evidence of growth or why it is
+outweighed.
+
+**Boundary.** Removing a hedge or limitation strengthens a claim, and the claim belongs to the
+writer: ask, never strip silently. Evaluative genres state real limitations plainly. Senior
+candidates (faculty, tenure files) get no volunteered limitation unless asked.
 
 **Why.** One hedging or negative sentence lowered rated research competence in an experiment
 with 305 professors [madera2019]; letters for accepted students stated productivity with more
-certainty [houser-lemmons]. Letters with examples plus one unfavorable statement were among
-the best received [knouse1983], and a mild negative after positives can raise persuasion
-[ein-gar2012]. Shared guide: *Use strengthening words sparingly to emphasize what you really
-care about*.
+certainty [houser-lemmons]. The "blemishing" benefit [ein-gar2012] holds under low-effort
+reading only and reverses under close scrutiny (Pass 2), while examples plus one unfavorable
+statement helped only when paired with strong concrete evidence [knouse1983]. Shared guide:
+*Use strengthening words sparingly to emphasize what you really care about*.
 
 ### Tailor the evidence, not the rank
 
@@ -498,7 +542,9 @@ rank (read as faint praise), or an effusive letter goes to British readers (read
 
 **Repair.** For American readers, make the rank and the verdict explicit; do not raise the
 temperature of the praise. For British and European readers, keep superlatives to the one
-calibrated claim.
+calibrated claim. For German-speaking and Central European committees, remember the
+*Arbeitszeugnis* instinct [gewo109]: "made an effort" reads as failure and an unexplained
+omission reads as condemnation, so state explicitly when you cannot assess a dimension.
 
 **Boundary.** No source documents Israeli conventions directly; this is inference from the
 American and European evidence. When writer and committee are both Israeli, the reader knows
@@ -541,7 +587,10 @@ inconsistent pronouns or titles, a stale date.
 call and the candidate macro.
 
 **Repair.** Delete residue; fix names, macros and pronouns. Use the candidate macro
-(`name`) or the literal name consistently, not both.
+(`\fname`) or the literal name consistently, not both. Export native PDF (never a scan),
+avoid watermarked crests behind body text [ernst], and on multi-page letters put the
+candidate's name in the page-2+ running header or footer so bulk-merged committee packets
+do not lose track of whose page 2 is on screen.
 
 **Boundary.** A deleted template paragraph may have been holding a place for content: say
 what was there.
@@ -563,3 +612,4 @@ Paraphrased from the sources named.
 | He may become an excellent researcher with time. | He already runs his own line of research: [story]. | *No hedges; at most one real limitation* [madera2019] |
 | She has published nine papers. | Her [venue] paper is the one to read: she proposed the evaluation, built the benchmark and wrote the paper; I advised. | *Describe the research, and translate its currency* [cra2015] |
 | Hardworking, conscientious, gets along with everyone. | [one story of a decision that showed judgement, and what came of it] | *Swap the candidate, not the words*; *Cut claims, not evidence* [cuny-samples] |
+| She is remarkably diligent and worked tirelessly until the experiments succeeded. | When our method failed on out-of-distribution splits two weeks before submission, she traced the drop to an evaluation leak, rebuilt the harness, and argued we should delay to fix the science. | *Swap the candidate, not the words*; *A claim the reader acts on needs a story only you could tell* [kuncel2014] |

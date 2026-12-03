@@ -1,13 +1,15 @@
 ---
 name: recommendation-letter
 description: >
-  Write, revise or retarget recommendation and evaluation letters — PhD and MSc admission,
-  fellowships (industry, Rhodes, Marshall, NSF GRFP, Israeli calls such as Rothschild, Azrieli,
-  Clore, Zuckerman), postdoc and faculty jobs, tenure and external review. Works top-down: genre
-  and call, then the verdict and its calibration, then evidence, then selection, then sentences,
-  and explains each finding so the writer learns the principle. Trigger on "recommendation
-  letter", "reference letter", "letter for my student", "improve this letter", "write a letter
-  for", "tenure letter", "external review letter", or a .tex letter on a letterhead template.
+  Write, revise or retarget recommendation, evaluation and grant support/collaboration letters —
+  PhD and MSc admission, fellowships (industry, Rhodes, Marshall, NSF GRFP, Israeli calls such as
+  Rothschild, Azrieli, Clore, Zuckerman), postdoc and faculty jobs, tenure and external review,
+  and grant letters of support or collaboration (NSF, DFG, NIH, BSF). Works top-down: genre and
+  call, then the verdict and its calibration, then evidence, then selection, then sentences, and
+  explains each finding so the writer learns the principle. Trigger on "recommendation letter",
+  "reference letter", "letter for my student", "improve this letter", "write a letter for",
+  "tenure letter", "external review letter", "support letter", "letter of collaboration", or a
+  .tex letter on a letterhead template.
 ---
 
 # Recommendation Letter Skill
@@ -83,13 +85,16 @@ A single sentence or paragraph is a **quick fix**: cite the entry, propose the r
 If the letter lives in a synced repository (an Overleaf git clone), pull before reading and again
 before writing back: the writer often edits it in the browser between turns.
 
-Ask, unless already clear: what genre and stage (`letter-types.md` Contents), for what call, read
-by whom (field, country), and the writer's relation to the candidate (advisor, prospective
-advisor, co-mentor, senior author over a daily mentor, collaborator, course instructor, manager).
-When someone else drafted the letter (a PhD student, a postdoc), settle whose voice it is before
-any finding: the writer's own voice quoting the drafter, or a co-signed letter
-(`letter-types.md`, *Structure by relation*). Ask for the call text or the referee form if there is one, and note its
-cap for this session. When a read-only review is wanted, say so and skip the pulls and writes.
+**Infer before asking.** Read the letter, template, and folder name first; state your inferred
+genre, stage, target reader (field, country), and relation in one line, and ask *only* what is
+genuinely ambiguous. (Genres and stages: `letter-types.md` Contents; relations: advisor,
+prospective advisor, co-mentor, senior author over a daily mentor, collaborator, course
+instructor, manager.) When someone else drafted the letter (a PhD student, a postdoc), settle
+whose voice it is before any finding: the writer's own voice quoting the drafter, or a co-signed
+letter (`letter-types.md`, *Structure by relation*). Ask for the call text or the referee form if
+there is one, and note its cap for this session. For external tenure/promotion dossiers received
+under an institutional NDA, keep third-party dossier materials out of memory and shared repos.
+When a read-only review is wanted, say so and skip the pulls and writes.
 
 **Read the template before the letter.** Classes differ: find where the candidate's names come
 from (`\candidate{}{}` or `\newcommand{\fname}`), where the recipient is (`\recipient`, or a "To:"
@@ -108,11 +113,13 @@ wrong), and the program's name.
 Run the checker on the letter:
 
 ```bash
-python3 tools/letter_check.py path/to/main.tex [--cap-words N]   # `py` on Windows
+python3 tools/letter_check.py path/to/main.tex [--genre recommendation|evaluation|support|collaboration] [--cap-words N]   # `py` on Windows
 ```
 
-Pass `--cap-words` only when the call sets a cap. The output feeds the levels below and decides
-nothing on its own; its advisory counts are prompts, not findings.
+Pass `--genre` whenever the letter is not a recommendation (so evaluation, support, and NSF/DFG
+collaboration letters skip irrelevant rank checks, and collaboration letters flag praise as a
+Level 0 risk). Pass `--cap-words` only when the call sets a cap. The output feeds the levels
+below and decides nothing on its own; its advisory counts are prompts, not findings.
 
 Then **draft all the findings** (Step 3) for yourself before sweeping, because the sweep needs to
 know which sentences they will rewrite.
@@ -154,9 +161,9 @@ contradict, a submission that is now accepted, an author position the letter mis
 writer title or count) goes in a short block above the findings, with the source, whatever level
 its finding sits at. A factual error that ships is worse than any wording.
 
-**Previews.** After the current level's findings, list the lower levels' findings one line each
-when the writer asks for the whole picture, or in a read-only review. The full block for each
-comes when its level is reached.
+**Previews.** Whenever you stop at a higher level, append a compact 1-line-per-item preview of
+what is queued at lower levels (at most 4 bullets) so the writer sees the whole picture before
+deciding. The full finding block for each comes when its level is reached.
 
 Level 0 holds only problems that change what the letter *is*: the wrong genre stance, a call
 rule that would get it discarded or unread (over a hard cap, a referee question left
@@ -191,10 +198,11 @@ where their letters live (Overleaf clones, a letters folder), read each letter's
 rank sentence and pool, and write one pseudonymous line per letter. Show the result and ask only
 what the letters do not say. The same pass fills the verdict ladder in `writer.local.md`.
 
-**Place the candidate among the writer's others.** Ask where this candidate sits relative to
-the ledger's candidates ("below the faculty letter, above the two fellowship letters"). Then
-check that the opening rung and the rank sentence keep that order (*Place the verdict phrase on
-your own ladder*).
+**Place the candidate among the writer's others** *(recommendation genres only — skip for
+external evaluations and grant support/collaboration letters)*. Ask where this candidate sits
+relative to the ledger's candidates ("below the faculty letter, above the two fellowship
+letters"). Then check that the opening rung and the rank sentence keep that order (*Place the
+verdict phrase on your own ladder*).
 
 ### Finding format
 
@@ -253,15 +261,18 @@ typos.
 
 ### Step 5 — Close
 
-If a TeX compiler is available, compile and look at page 1 as an image before reporting (without
-one, read the class file to see what the macros print). Macros
-expand into sentences nobody wrote ("recommend her to the PhD Admissions Committee as a PhD
-student"), and notes, headers and page breaks only show in the output. Compare the page count
+If a TeX compiler is available, compile in a scratch copy (never inside a synced Overleaf
+directory, so `.aux`/`.log`/`.pdf` artifacts never pollute Overleaf) and look at page 1 as an
+image before reporting (without a compiler, read the class file to see what the macros print).
+Macros expand into sentences nobody wrote ("recommend her to the PhD Admissions Committee as a
+PhD student"), and notes, headers and page breaks only show in the output. Compare the page count
 with the version before your edits: an edit that pushes the signature block onto a page of its
-own needs a tighter wording, not a new page.
+own needs a tighter wording, not a new page. If the letter runs past one page, check whether
+pages 2+ carry the candidate's name in a running header or footer.
 
-Report what changed by level and what was deferred, and record the letter's rung, rank
-sentence and pool level in the ledger. Offer the next level down if findings remain there.
+Report what changed by level and what was deferred, and — for recommendation genres — record the
+letter's rung, rank sentence and pool level in the ledger. Offer the next level down if findings
+remain there.
 
 ---
 
@@ -279,7 +290,8 @@ sentence and pool level in the ledger. Offer the next level down if findings rem
    - the two or three claims the reader will act on, each with its story or calibrating number;
    - the one or two key works, with venue, status, convention and the candidate's role;
    - the genre's expected items from `letter-types.md`, and which the writer cannot assess;
-   - at most one real limitation, for a junior candidate, if the writer wants one.
+   - a limitation only when it earns its place (already visible in the file, an unmistakable
+     "care and feeding" note, or required by the call/genre — never invented for balance).
    A claim without evidence does not enter the draft; ask for the evidence or drop the claim.
 4. **Scaffold, then draft.** Pick the paragraph plan for the stage and the writer's relation
    (`letter-types.md`, *Paragraph plans* and *Structure by relation*). Before any prose, put the

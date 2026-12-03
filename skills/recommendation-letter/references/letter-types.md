@@ -17,7 +17,7 @@ Say which section you borrowed from.
 | Recommendation | Advocate and rank | [PhD and MSc admission](#phd-and-msc-admission) · [When the writer is not the supervisor](#when-the-writer-is-not-the-supervisor) · [Research engineer, staff and pre-doctoral positions](#research-engineer-staff-and-pre-doctoral-positions) · [Industry PhD fellowships](#industry-phd-fellowships) · [Foundation and government fellowships](#foundation-and-government-fellowships) · [Israeli calls](#israeli-calls) · [Postdoc positions](#postdoc-positions) · [Faculty jobs](#faculty-jobs) |
 | Evaluation | Assess at arm's length | [Tenure, promotion and external review](#tenure-promotion-and-external-review) |
 | Structure | Paragraph plans by stage and relation | [Structure by stage](#structure-by-stage) · [Paragraph plans](#paragraph-plans) · [Structure by relation](#structure-by-relation) · [Weak, average and strong](#weak-average-and-strong) |
-| Other | Short stance notes | [Sponsor and host letters](#sponsor-and-host-letters) · [Visa expert letters](#visa-expert-letters) · [Award endorsements](#award-endorsements) · [Industry references](#industry-references) |
+| Other | Short stance notes | [Sponsor and host letters](#sponsor-and-host-letters) · [Grant collaboration and support letters](#grant-collaboration-and-support-letters) · [Visa expert letters](#visa-expert-letters) · [Award endorsements](#award-endorsements) · [Industry references](#industry-references) |
 
 ---
 
@@ -156,8 +156,12 @@ preparation.
 - Course context where relevant: rank in a class of stated size.
 - A short writer paragraph for calibration, especially from a less-known institution.
 
-**Grids.** US portals pair the letter with a ratings grid (Top 1/5/10/25/50%). The grid and
-the letter must agree: a "top 1%" box needs the letter to justify it.
+**Grids.** US portals pair the letter with a ratings grid (Top 1/5/10/25/50%). Do not let the
+grid contradict the letter: a "top 1%" box needs the letter's evidence and pool to justify it.
+Because portal grids inflate harder than prose (an honest "Top 10%" against an elite pool can
+sit below a portal's checkbox median), keep the prose rank fixed to your pool and ledger, and
+calibrate the grid box to the target program's pool when a student applies across very
+different tiers [krishnamurthi].
 
 **Length.** 1–2 pages for a research letter; US readers find two pages stronger than one
 [guo]. Cambridge: 500–1,000 words is typical, not a cap. Plan: see [Paragraph plans](#paragraph-plans).
@@ -191,6 +195,22 @@ A co-mentor, collaborator or senior colleague writes a different letter from the
 - **A cost to the writer is a strong signal only once the relationship is stated.** "I recommend
   him despite my own interest in keeping him" reads as calibration when the reader knows the
   writer works with him; before that, it reads as an employer letting someone go.
+- **Neutralizing a missing or broken advisor letter.** When a candidate applies without their
+  primary advisor's letter, committees form three anxieties: scientific doubt, interpersonal
+  difficulty, and whether anyone saw their day-to-day work. Handle all three cleanly:
+  1. *Name the absence briefly and neutrally* (1–2 sentences) — silence lets the committee
+     invent the worst story (e.g., "Although Dr. X served as nominal advisor, \fname drove this
+     line independently with my group over the past three years" or "Following differing
+     research directions with her former advisor, \fname transitioned to collaborating
+     independently with our group and produced...").
+  2. *Never criticize or diagnose the advisor in writing* — words like "toxic" or lab-politics
+     detail backfire on the candidate as a drama risk.
+  3. *Over-deliver on the two missing proofs:* granular first-hand technical depth (code,
+     proofs, drafts) and behavioral proof of collegiality and receptivity to sharp critique
+     (not adjectives like "pleasant"). Flip working without advisor patronage into proof of
+     early independence.
+  4. *Coordinate the set:* only **one** senior, credible writer should include the 1–2 sentence
+     explanation; if all three letters dwell on it, it reads as an ongoing crisis.
 
 ## Research engineer, staff and pre-doctoral positions
 
@@ -319,7 +339,15 @@ requests calls them lazy and biased, preferring "would I support this at my own 
 **Length.** 2–3 pages.
 
 **Pitfalls.** Lukewarm enthusiasm, which a famous name does not rescue; a missing advisor
-letter (the candidate's problem, but worth telling them).
+letter (see [When the writer is not the supervisor](#when-the-writer-is-not-the-supervisor)
+on neutralizing it if you are stepping in as a collaborator).
+
+**SLAC and teaching-intensive searches.** Flip the R1 balance: a letter that praises only
+research while ignoring undergraduates hurts at a liberal arts college. Teaching evidence
+cannot be student-evaluation recitation ("got 4.8/5, students love her" — the teaching
+equivalent of D.W.I.C.); the gold standard is **direct classroom observation** detailing
+pacing, active learning, how the candidate handled a wrong student answer, syllabus or
+assignment design, and iteration after feedback.
 
 ## Tenure, promotion and external review
 
@@ -331,7 +359,10 @@ five years), no close personal tie, not employed at the candidate's institution.
 relationship in the first lines; if there is a conflict, decline and give the reason.
 
 **Reader.** Department, then college and university committees, the provost; mostly outside
-the field. Some systems pass a redacted copy to the candidate.
+the field. Some systems (including several US public universities under state open-records
+laws) pass a redacted copy to the candidate, and unique anecdotes can still identify the
+writer: stick to verifiable scholarly output and avoid gratuitous personal remarks. Treat
+the external dossier as confidential under the requesting university's NDA.
 
 **Question.** Does the record meet **the requesting institution's** stated standard for the
 rank, judged by an independent expert?
@@ -362,6 +393,26 @@ their contribution to the project, facilities and environment, synergy with the 
 mentorship plan, and acknowledgement of the host's obligations. An Azrieli sponsor may back
 one candidate only. A Rothschild host invitation must not be a recommendation.
 
+## Grant collaboration and support letters
+
+Two distinct genres that break recommendation-letter rules:
+
+- **NSF letters of collaboration.** A Level 0 tripwire: state **intent to collaborate and
+  committed resources only**, with **zero praise, ranking, or evaluation of the PI or
+  project**. Under the NSF PAPPG, unauthorized praise or endorsement turns the letter into a
+  prohibited letter of support and can cause the proposal to be returned without review
+  [nsf-pappg]; use NSF's standard one-sentence text. Skip recommendation-letter checks
+  (`--genre collaboration`).
+- **Letters of support and cooperation (NIH, DFG external partner, BSF, foundation grants).**
+  Not a recommendation or rank — DFG in particular ignores praise-only endorsements without a
+  functional role (and for Emmy Noether *host* institutions, the binding document is DFG
+  Form 53.12, not a free letter). In ~0.5–1 page, establish three things: (1) **non-overlapping
+  complementarity** (the exact data, method, compute or domain expertise you bring that the
+  PI's group lacks), (2) **credible synergy** (prior joint work, shared code or pilot results
+  showing the collaboration is real, not bolted on), and (3) **concrete operational
+  commitment** (meeting cadence, hosting a student stay, guaranteed data or resource access).
+  Keep any endorsement of the PI brief and grounded in shared work. Run `--genre support`.
+
 ## Visa expert letters
 
 O-1A, EB-1A and EB-1B letters are legal evidence read by a non-expert officer. Map specific
@@ -379,5 +430,13 @@ endorsements with no specific content fail. Some awards (ACM) require an ethics 
 
 ## Industry references
 
-Verifiable facts, examples of job performance and growth areas, often by phone or a short
-form. Avoid statements the writer cannot substantiate.
+Split sharply by destination:
+
+- **Industry research labs** (DeepMind, FAIR, Anthropic, OpenAI research): read like a
+  streamlined postdoc/faculty letter — emphasize technical taste, speed to impact, open-source
+  or benchmark adoption, and low-ego collaboration in large multi-person teams.
+- **Applied industry, SWE and alt-ac roles:** hiring managers skim in under a minute and
+  usually stop after **1 page**. Avoid CV recitation, abstract theory praise, and academic
+  understatement; lead with execution speed, delivery under ambiguity, and stakeholder impact.
+  Strategic bolding of key metrics and 2–3 tight bullet points work well here. Verifiable
+  facts only; avoid statements you cannot substantiate.

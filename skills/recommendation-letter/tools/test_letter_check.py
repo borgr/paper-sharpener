@@ -52,7 +52,7 @@ class TestStrong(unittest.TestCase):
 
     def test_no_residue_or_hedges(self):
         self.assertNotIn("Template residue and names", entries(self.rep))
-        self.assertNotIn("No hedges; at most one real limitation", entries(self.rep))
+        self.assertNotIn(letter_check.NO_HEDGES_ENTRY, entries(self.rep))
 
     def test_rank_has_pool_and_window(self):
         self.assertEqual(entries(self.rep, 1), [])
@@ -128,7 +128,7 @@ class TestComments(unittest.TestCase):
     def test_percent_comment_stripped_but_escaped_kept(self):
         rep = run("\\begin{document}\nShe is in the top 5\\% of the 40 students I taught in 10 years. "
                   "% might weak\n\n\\end{document}\n")
-        self.assertNotIn("No hedges; at most one real limitation", entries(rep))
+        self.assertNotIn(letter_check.NO_HEDGES_ENTRY, entries(rep))
 
 
 
@@ -182,6 +182,153 @@ class TestPlaceholders(unittest.TestCase):
                                  "of the roughly 100 researchers I worked with over 10 years, she is one of the five most creative"))
         self.assertNotIn("no rank or comparative claim anywhere in the letter",
                          [f["what"] for f in rep["findings"]])
+
+
+class TestGenresAndPrecision(unittest.TestCase):
+    def test_verdict_phrase_satisfies_first_paragraph(self):
+        doc = r"""\documentclass{wisletter}
+\candidate{Dana}{Levi}
+\begin{document}
+\opening{Dear Committee,}
+
+I strongly recommend \fname{} \lname{} for a faculty position.
+
+She is the strongest of the 30 students I advised since 2015. She is original and independent.
+
+\closing{Sincerely,}
+\end{document}
+"""
+        rep = run(doc)
+        self.assertNotIn("The first paragraph carries the verdict", entries(rep, 1))
+
+    def test_collaboration_flags_praise_and_skips_rank(self):
+        doc = r"""\documentclass{wisletter}
+\begin{document}
+\opening{Dear Committee,}
+
+I am delighted to recommend Dr. Smith, an exceptional researcher, and intend to collaborate on this NSF project.
+
+\closing{Sincerely,}
+\end{document}
+"""
+        rep = run(doc, genre="collaboration")
+        self.assertIn("Know which genre you are writing", entries(rep, 0))
+        self.assertEqual(entries(rep, 1), [])
+
+    def test_support_skips_rank_and_bias(self):
+        doc = r"""\documentclass{wisletter}
+\begin{document}
+\opening{Dear Committee,}
+
+I am happy to support the Emmy Noether project and will share our evaluation benchmarks and host a student visit.
+
+\closing{Sincerely,}
+\end{document}
+"""
+        rep = run(doc, genre="support")
+        self.assertEqual(entries(rep, 1), [])
+
+    def test_institution_rank_not_flagged_as_candidate_rank(self):
+        doc = STRONG.replace(
+            "She is original",
+            "She moved to one of the top institutions in her field. She is original",
+        )
+        rep = run(doc)
+        self.assertEqual(entries(rep, 1), [])
+
+    def test_positive_criticism_and_others_lack_not_flagged(self):
+        doc = STRONG.replace(
+            "She is original",
+            "She takes criticism seriously, a maturity which many senior researchers lack. "
+            "She supported teammates through personal difficulties with professionalism. She is original",
+        )
+        rep = run(doc)
+        self.assertNotIn(letter_check.NO_HEDGES_ENTRY, entries(rep, 3))
+
+    def test_health_detail_flagged_advisory(self):
+        doc = STRONG.replace("She is original", "After recovering from depression in 2024, she is original")
+        rep = run(doc)
+        whats = [f["what"] for f in rep["findings"] if f["level"] == 1]
+        self.assertTrue(any("medical/health detail" in w for w in whats))
+
+    def test_nested_textbf_unwrapped_and_under_peer_review_accepted(self):
+        doc = STRONG.replace(
+            "The resulting paper was accepted at NeurIPS 2025, where she is first author.",
+            r"\textbf{\fname{} led three papers}, all now under peer review. The third paper shows her maturity.",
+        )
+        rep = run(doc)
+        self.assertNotIn("Describe the research, and translate its currency", entries(rep, 2))
+        self.assertNotIn(r"\textbf", rep["first_paragraph"])
+
+    def test_parenthetical_nickname_not_flagged_as_literal_name(self):
+        doc = r"""\documentclass{wisletter}
+\candidate{Sam}{Cohen}
+\begin{document}
+\opening{Dear Committee,}
+
+I strongly recommend Samuel (Sam) Cohen. \fname{} is the strongest of 30 students since 2015 and is original.
+
+\closing{Sincerely,}
+\end{document}
+"""
+        rep = run(doc)
+        self.assertNotIn("Template residue and names", entries(rep, letter_check.MECH))
+
+    def test_inline_switch_and_newcommand_recto_expand(self):
+        doc = r"""\documentclass{wisletter}
+\candidate{Dana}{Levi}
+\newcommand{\recto}{Google PhD Fellowship}
+\newif\ifms \msfalse
+\newcommand{\target}{\ifms the MS program\else doctoral study\fi}
+\begin{document}
+\opening{Dear Committee,}
+
+I strongly recommend \fname{} for \target{} and the \recto{}. She is the strongest of 30 students since 2015 and is original.
+
+\closing{Sincerely,}
+\end{document}
+"""
+        rep_phd = run(doc)
+        self.assertIn("doctoral study", rep_phd["first_paragraph"])
+        self.assertIn("Google PhD Fellowship", rep_phd["first_paragraph"])
+        self.assertNotIn("\\ifms", rep_phd["first_paragraph"])
+        rep_ms = run(doc, overrides={"ms": True})
+        self.assertIn("the MS program", rep_ms["first_paragraph"])
+
+    def test_stale_preamble_name_and_opening_footnote_flagged(self):
+        doc = r"""\documentclass{csail-letter}
+\newcommand{\fname}{Maya}
+\newcommand{\lname}{Patel}
+\begin{document}
+\opening{Dear Committee,}
+
+I strongly recommend Dana Levi for the fellowship.\footnote{About me.} She has worked with me for two years on two large projects that resulted in strong empirical and theoretical advances, and she is the strongest of the 30 students I have supervised since 2015. She is original and independent, and she designed the full evaluation protocol on her own.
+
+\closing{Sincerely,}
+\end{document}
+"""
+        rep = run(doc)
+        mech_whats = [f["what"] for f in rep["findings"] if f["level"] == letter_check.MECH]
+        self.assertTrue(any("stale copied template" in w for w in mech_whats))
+        l1_entries = entries(rep, 1)
+        self.assertIn("Your credentials calibrate, they do not impress", l1_entries)
+
+    def test_grad_students_lack_and_among_the_rare_not_flagged(self):
+        doc = STRONG.replace(
+            "She is original",
+            "She is among the rare scholars tackling this problem, showing maturity that grad students often lack. She is original",
+        )
+        rep = run(doc)
+        self.assertEqual(entries(rep, 1), [])
+        self.assertNotIn(letter_check.NO_HEDGES_ENTRY, entries(rep, 3))
+
+    def test_named_peer_comparison_needs_no_pool_size(self):
+        doc = STRONG.replace(
+            "She is original",
+            "Her mentoring is stronger than those of Jane Roe and John Doe when they applied. She is original",
+        )
+        rep = run(doc)
+        self.assertEqual(entries(rep, 1), [])
 
 
 if __name__ == "__main__":
