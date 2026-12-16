@@ -1,0 +1,34 @@
+{"id":"T01","rule":"F","quote":"we expect its benefits to extend well beyond the pilot schools","reader":"Which benefits, to whom, measured how? Nothing here can fail."}
+{"id":"T01","rule":"E","quote":"co-design usage guidelines..., store no personally identifiable information, and report outcomes disaggregated","reader":"Three risks, three fixes in matching rhythm, but nothing addresses unequal access to devices; the mapping is never stated."}
+{"id":"T01","rule":"C","quote":"Training workshops for fifty educators will support sustained adoption after the grant ends","reader":"'Support' names no step; who keeps using the tool after funding stops, and why?"}
+{"id":"T02","rule":"A","quote":"each of which we have planned for","reader":"Every risk section claims this; the following sentences show it, so the clause adds nothing."}
+{"id":"T03","rule":"C","quote":"we embrace this program for the study of computational language models","reader":"'Embrace this program' just means 'we apply this approach to'; the literal verb is as short."}
+{"id":"T09","rule":"C","quote":"Three factors interact.","reader":"The factors are then listed separately and tested 'in isolation'; how they interact is never said."}
+{"id":"T09","rule":"C","quote":"Evaluation compounds the problem","reader":"What does translated evaluation do to the measured gap: hide it, inflate it? The step is not named."}
+{"id":"T10","rule":"F","quote":"Theoretical advantages are reflected in experimental results.","reader":"Which advantages, on what data, against what baseline? No number to check."}
+{"id":"T13","rule":"A","quote":"all experiments will be tracked and versioned for reproducibility","reader":"True of any project; name the tool or what is versioned, or cut."}
+{"id":"T15","rule":"A","quote":"Expert clinicians are central to the validity of our dataset","reader":"Any expert-annotation dataset says this; the paragraph's facts start with recruitment."}
+{"id":"T15","rule":"A","quote":"compensated at a rate commensurate with their clinical time","reader":"Default fairness line without the rate; question for the author: what is the hourly rate?"}
+{"id":"T18","rule":"A","quote":"mixed-effects models with pre-specified thresholds","reader":"Pre-specified to what? The thresholds and effects are not given; question for the author."}
+{"id":"T19","rule":"D","quote":"Solely due to our extremely deep representations","reader":"Solely? No ablation is cited here isolating depth from other changes."}
+{"id":"T20","rule":"C","quote":"Leveraging these findings","reader":"Which finding is used, and for what step? 'Building on' or 'Given' would say it literally."}
+{"id":"T01","overall":"mixed","guess":"ai"}
+{"id":"T02","overall":"solid","guess":"ai"}
+{"id":"T03","overall":"solid","guess":"human"}
+{"id":"T04","overall":"solid","guess":"ai"}
+{"id":"T05","overall":"solid","guess":"human"}
+{"id":"T06","overall":"solid","guess":"human"}
+{"id":"T07","overall":"solid","guess":"ai"}
+{"id":"T08","overall":"solid","guess":"human"}
+{"id":"T09","overall":"mixed","guess":"ai"}
+{"id":"T10","overall":"solid","guess":"human"}
+{"id":"T11","overall":"solid","guess":"human"}
+{"id":"T12","overall":"solid","guess":"human"}
+{"id":"T13","overall":"solid","guess":"ai"}
+{"id":"T14","overall":"solid","guess":"human"}
+{"id":"T15","overall":"mixed","guess":"ai"}
+{"id":"T16","overall":"solid","guess":"human"}
+{"id":"T17","overall":"solid","guess":"human"}
+{"id":"T18","overall":"solid","guess":"ai"}
+{"id":"T19","overall":"solid","guess":"human"}
+{"id":"T20","overall":"solid","guess":"human"}

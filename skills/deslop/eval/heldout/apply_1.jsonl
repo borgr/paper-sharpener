@@ -1,0 +1,36 @@
+{"id":"T01","rule":"F","quote":"we expect its benefits to extend well beyond the pilot schools","reader":"Beyond to where, measured how? Nothing here can fail."}
+{"id":"T01","rule":"C","quote":"which addresses the connectivity gaps that exclude many rural communities","reader":"Literal version is just 'so it works without internet'; same length, no new facts."}
+{"id":"T01","rule":"C","quote":"Training workshops for fifty educators will support sustained adoption after the grant ends","reader":"'Support adoption' names no step; who keeps using it, and what keeps it running?"}
+{"id":"T01","overall":"mixed","guess":"ai"}
+{"id":"T02","overall":"solid","guess":"ai"}
+{"id":"T03","rule":"C","quote":"we embrace this program for the study of computational language models","reader":"'Embrace' is a figure; 'we apply this approach to' says the same with no new facts."}
+{"id":"T03","rule":"F","quote":"investigating learning trajectories","reader":"An activity, not a stake: what about the trajectories do you expect to find?"}
+{"id":"T03","overall":"mixed","guess":"human"}
+{"id":"T04","overall":"solid","guess":"ai"}
+{"id":"T05","overall":"solid","guess":"human"}
+{"id":"T06","overall":"solid","guess":"human"}
+{"id":"T07","overall":"solid","guess":"ai"}
+{"id":"T08","overall":"solid","guess":"human"}
+{"id":"T09","rule":"A","quote":"Multilingual language models perform unevenly because their training conditions favor ... high-resource languages","reader":"Every multilingual paper opens with this; the uncited curse of multilinguality is field history."}
+{"id":"T09","rule":"C","quote":"Evaluation compounds the problem","reader":"'Compounds' names no step; literally, benchmarks also miss these languages' phenomena, and the project does not test that."}
+{"id":"T09","overall":"mixed","guess":"ai"}
+{"id":"T10","rule":"A","quote":"Theoretical advantages are reflected in experimental results.","reader":"True of any methods paper; which advantage, which experiment, by how much?"}
+{"id":"T10","overall":"solid","guess":"human"}
+{"id":"T11","rule":"F","quote":"studying this inductive bias is an opportunity to study the linguistic representation","reader":"An opportunity promises nothing; what would studying it reveal or refute?"}
+{"id":"T11","overall":"solid","guess":"human"}
+{"id":"T12","overall":"solid","guess":"human"}
+{"id":"T13","rule":"A","quote":"Hyperparameters will be tuned on a validation fold","reader":"Default practice with no search space, budget or fold; tells me nothing about this project."}
+{"id":"T13","overall":"solid","guess":"ai"}
+{"id":"T14","overall":"solid","guess":"human"}
+{"id":"T15","rule":"A","quote":"Expert clinicians are central to the validity of our dataset","reader":"True of every clinical annotation project; the sentence's content is the recruitment that follows."}
+{"id":"T15","rule":"F","quote":"which allows us to analyze systematic differences between subgroups","reader":"Which subgroups, and what difference would change anything? Nothing here can fail."}
+{"id":"T15","overall":"solid","guess":"ai"}
+{"id":"T16","overall":"solid","guess":"human"}
+{"id":"T17","overall":"solid","guess":"human"}
+{"id":"T18","rule":"A","quote":"Statistical comparisons will use mixed-effects models with pre-specified thresholds","reader":"'Pre-specified thresholds' with no threshold given is the default stated without its number."}
+{"id":"T18","overall":"solid","guess":"ai"}
+{"id":"T19","rule":"D","quote":"Solely due to our extremely deep representations","reader":"Solely? No ablation in the text isolates depth as the only cause of the 28%."}
+{"id":"T19","overall":"solid","guess":"human"}
+{"id":"T20","rule":"C","quote":"Leveraging these findings, we compare the relative performance","reader":"'Leveraging' hides the step; say what the findings let you do (e.g. 'Given these findings')."}
+{"id":"T20","rule":"C","quote":"Initial analysis of these stages presents phenomena clusters","reader":"Study-object subject with a figurative verb; literally 'in initial analysis we find clusters'."}
+{"id":"T20","overall":"solid","guess":"human"}

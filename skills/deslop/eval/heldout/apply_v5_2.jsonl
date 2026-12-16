@@ -1,0 +1,49 @@
+{"id":"T01","rule":"F","quote":"we expect its benefits to extend well beyond the pilot schools","reader":"Beyond how far, measured how? Nothing here can fail."}
+{"id":"T01","rule":"punct","quote":"in under-resourced classrooms, where teachers often manage forty or more pupils","reader":"'where' relative clause on a non-place; split or use which (F: 'can help')."}
+{"id":"T01","rule":"1b","quote":"enabling ministries and nonprofit organizations to adapt it without licensing costs","reader":"Shallow -ing tail claims an uptake the text does not support."}
+{"id":"T01","rule":"G","quote":"Training workshops for fifty educators will support sustained adoption after the grant ends.","reader":"Impact, release, offline, risks, training each get one line; which one carries the plan?"}
+{"id":"T02","rule":"A","quote":"carries technical, operational, and safety risks, each of which we have planned for","reader":"Ritual risk opener; the following sentences say it with facts (D: 'each')."}
+{"id":"T02","rule":"punct","quote":"A second risk is hardware failure or supply delay; we will purchase","reader":"Semicolon between two independent clauses."}
+{"id":"T03","rule":"A","quote":"This consistency provides an important starting point for linguistic study.","reader":"Generic value claim; any reader of the field already grants it (C: 'provides')."}
+{"id":"T03","rule":"F","quote":"we embrace this program for the study of computational language models, investigating learning trajectories","reader":"Activity aim, no result or question that could fail follows (C: 'embrace'; 1b: 'In this paper')."}
+{"id":"T04","rule":"G","quote":"All code, activations, and annotated features will be made publicly available.","reader":"Ordinal methods, robustness, criteria, release, all at one volume; which step is the risky one?"}
+{"id":"T07","rule":"B","quote":"measures scientific reasoning in a way that existing tests do not","reader":"Teaser holds back the difference; the next sentence gives it (saturation, contamination)."}
+{"id":"T07","rule":"G","quote":"Deliverables include the dataset, documentation following the datasheets framework, a leaderboard","reader":"Each step one sentence, closes on deliverables; no item marked as the hard one."}
+{"id":"T08","rule":"punct","quote":"depth of up to 152 layers—8 deeper than VGG nets","reader":"Em dash."}
+{"id":"T09","rule":"B","quote":"Three factors interact.","reader":"Teaser; also how they interact is never said."}
+{"id":"T09","rule":"G","quote":"The third is capacity competition.","reader":"Three ordinal openers, each factor at the same weight; which is the project's bet?"}
+{"id":"T09","rule":"E","quote":"Beyond these, much of the available text in low-resource languages is machine-translated","reader":"Announced triad, then a fourth and fifth factor; the three was for rhythm."}
+{"id":"T10","rule":"A","quote":"Theoretical advantages are reflected in experimental results.","reader":"Which advantages, which results? Nothing checkable (C: 'reflected')."}
+{"id":"T11","rule":"1a","quote":"beyond what can be gleaned from inspecting the behavior of an adult speaker","reader":"'what' as a noun; name the information that adult behavior gives."}
+{"id":"T12","rule":"1b","quote":"Recent evidence [41, 44] reveals that network depth is of crucial importance","reader":"'crucial' is an overused intensifier; say depth improves results."}
+{"id":"T13","rule":"punct","quote":"In the third stage, we close the loop with the experimental team: the model proposes","reader":"Colon after a full clause in place of 'that is'."}
+{"id":"T13","rule":"A","quote":"Hyperparameters will be tuned on a validation fold, and all experiments will be tracked","reader":"Default practice; true of any ML project."}
+{"id":"T14","rule":"punct","quote":"token-level tasks such as named entity recognition and question answering, where models are required","reader":"'where' relative clause on a non-place."}
+{"id":"T15","rule":"A","quote":"Expert clinicians are central to the validity of our dataset","reader":"True of any expert-annotated dataset; the recruitment half carries the fact."}
+{"id":"T15","rule":"G","quote":"A pilot with ten clinicians in the first quarter will refine the interface","reader":"Recruitment, compensation, ethics, demographics, pilot ticked at one volume; what is the risk?"}
+{"id":"T17","rule":"punct","quote":"unbiased estimator of the lower bound; this SGVB (Stochastic Gradient Variational Bayes) estimator can be used","reader":"Semicolon between two independent clauses (1a: 'a simple')."}
+{"id":"T18","rule":"punct","quote":"Safety is evaluated throughout: every action is logged","reader":"Colon after a full clause in place of 'because/for example'."}
+{"id":"T18","rule":"G","quote":"all evaluation code and logs will be released so that other groups can reproduce","reader":"Levels, metrics, safety, stats, release all one line each; nothing marked as the risk."}
+{"id":"T19","rule":"D","quote":"Solely due to our extremely deep representations, we obtain a 28% relative improvement","reader":"Solely? No ablation shown here isolates depth as the only cause."}
+{"id":"T20","rule":"1b","quote":"Leveraging these findings, we compare the relative performance","reader":"'Leveraging' for 'using'."}
+{"id":"T20","rule":"1b","quote":"whose performance progresses in unison, suggesting a potential link between the generalizations","reader":"Stacked qualifiers: 'suggesting a potential'; keep one hedge (C: 'presents')."}
+{"id":"T01","overall":"hollow","guess":"ai","why":"Impact boilerplate, -ing tails, checklist of release/risk/training lines"}
+{"id":"T02","overall":"mixed","guess":"ai","why":"Tidy risk-by-risk register, ritual opener, uniform mitigation sentences"}
+{"id":"T03","overall":"mixed","guess":"human","why":"Dense real citations, odd phrasing, footnote artifact, slight grammar slips"}
+{"id":"T04","overall":"mixed","guess":"ai","why":"First/Second/Third, pre-registered criteria and release closer, evenly weighted"}
+{"id":"T05","overall":"solid","guess":"human","why":"Known BERT abstract; numbers carry every claim"}
+{"id":"T06","overall":"solid","guess":"human","why":"Specific contrast with cited models, concrete mechanism"}
+{"id":"T07","overall":"mixed","guess":"ai","why":"Teaser opener, step-per-sentence plan, deliverables closer"}
+{"id":"T08","overall":"solid","guess":"human","why":"ResNet abstract; numbers, citation brackets, slightly unidiomatic English"}
+{"id":"T09","overall":"mixed","guess":"ai","why":"Announced triad with ordinal openers, then extra factors; goal-shaped closer"}
+{"id":"T10","overall":"solid","guess":"human","why":"VAE abstract; precise technical claims, one vague closer"}
+{"id":"T11","overall":"solid","guess":"human","why":"Specific finding, idiosyncratic phrasing ('gleaned', 'mutual inductive bias')"}
+{"id":"T12","overall":"solid","guess":"human","why":"Citation-dense context, quoted 'very deep', non-native phrasing"}
+{"id":"T13","overall":"mixed","guess":"ai","why":"Many specifics but default-practice closer, uniform stage sentences"}
+{"id":"T14","overall":"solid","guess":"human","why":"Citation-dense related work, run-on list, inline author-year format"}
+{"id":"T15","overall":"mixed","guess":"ai","why":"Classic checklist: ethics, compensation, pilot each one sentence"}
+{"id":"T16","overall":"solid","guess":"human","why":"Long technical sentence, repeated 'efficient', unpolished 'purposes' tail"}
+{"id":"T17","overall":"solid","guess":"human","why":"VAE abstract; precise problem and estimator, author semicolon"}
+{"id":"T18","overall":"mixed","guess":"ai","why":"Ordinal levels, colon tic, release-for-reproducibility closer"}
+{"id":"T19","overall":"solid","guess":"human","why":"Concrete results, footnote artifact, '1st places' non-native phrasing"}
+{"id":"T20","overall":"mixed","guess":"human","why":"Specific finding, hedging and scare quotes, idiosyncratic 'phenomena clusters'"}

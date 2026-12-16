@@ -28,6 +28,12 @@ Improves your academic writing at any granularity — from a single sentence to 
 
 > **Try:** *"improve this paragraph"* · *"rewrite this section"* · *"check my writing"* · *"make this sentence stronger"*
 
+### 🧹 Deslop
+
+Edits scientific and grant prose, mostly model-drafted, to remove what makes it read as hollow or machine-made: sentences that tell an expert nothing new, say a claim twice, use a metaphor in place of a mechanism, claim "every" without a count, name a placeholder instead of a choice, or promise nothing that could fail, and paragraphs that tick boxes at equal weight. Then it fixes wording tics, jargon and flow. It never invents a fact. Anything a fix would need becomes a question for you. The rules were tuned against pre-2023 human papers and tested blind, and the test set ships with the skill (`skills/deslop/eval/`). Invoke it explicitly with `/deslop`.
+
+> **Try:** *"/deslop this abstract"* · *"/deslop the aims section"*
+
 ### 📨 Recommendation Letter
 
 Writes, revises and retargets recommendation and evaluation letters: admission, fellowships, postdoc and faculty jobs, tenure and external review. It works top-down, the way committees read: genre and call first, then the verdict and how believable its rank is, then the evidence, then what dilutes it, then sentences. Each finding says what is wrong, why it matters to the reader (with the evidence behind it), and a suggested rewrite; typos are fixed directly and listed. The tips come from letter-writing guides, committee testimony, and empirical studies of letters and their outcomes, critiques included.
@@ -64,6 +70,7 @@ git clone git@github.com:borgr/paper-sharpener.git ~/paper-sharpener
 ln -s ~/paper-sharpener/skills/paper-review ~/.claude/skills/paper-review
 ln -s ~/paper-sharpener/skills/writing-assistant ~/.claude/skills/writing-assistant
 ln -s ~/paper-sharpener/skills/recommendation-letter ~/.claude/skills/recommendation-letter
+ln -s ~/paper-sharpener/skills/deslop ~/.claude/skills/deslop
 ```
 
 Symlinks rather than copies, so `git pull` in the clone updates the installed skills.

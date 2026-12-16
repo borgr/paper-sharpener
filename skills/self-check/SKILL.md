@@ -147,6 +147,9 @@ regenerate the rules instead of memorising them.
 
 ## What this does not do
 
+It does not edit draft prose for hollow sentences or AI tics. That is `deslop`, which
+rewrites while this only queries, so run deslop on a draft and this before submission.
+
 It does not judge whether the research is sound, and it does not check structure — whether
 the argument exists and in what order is a different and more expensive pass.
 

@@ -1,0 +1,15 @@
+In this paper, we create better base models at hardly any cost, by fusing multiple existing fine tuned models into one. Specifically, we fuse by averaging the weights of these models. We show that the fused model results surpass the pretrained model ones. We also show that fusing is often better than intertraining.
+
+Over the past decade, pretrained models has dominated the world of NLP. Such pretrained models are first trained on a source task. Then, they serve as an initialization point for training on a new target task. Training the base model parameters on a target task is termed finetuning and is the current most effective way of training (Chen et al., 2022), yielding higher performance and more stable training process, with less labeled data.
+
+In this work, we present a novel approach for weight initialization, leveraging the preexisting finetuned models. Specifically, we propose in Section §2 to fuse together many models finetuned on source tasks to leverage the resources invested in their training process, for future target tasks. While pretrained models are few, and pre-training new models is expensive, existing finetuned models are abundant (App. A) and can be easily reused.
+
+A well known approach for selecting a weight initialization, is called intertraining (Phang et al., 2018). In this approach, the base model is a fine tuned model of another task, preferably related to the target task. Fusing generalizes intertraining (See Fig. 1). Fusing is combining several finetuned models, while intertraining can be seen as special case of "combining" only a single model.
+
+We experiment with fusing on 3 families of datasets consisting of 30 datasets (§4). We find that fusing consistently outperforms pretraining in both accuracy and stability on T5. Further, we find fusing to be often better than intertraining, when fused models are chosen carefully. Specifically, fusing two models, is often better than intertraining with either one of them. Fusing the best two finetuned models for intertraining led to the best results in our experiment.
+
+We define model Fusion (See Fig. 1) as the process of taking several finetuned models and creating a new base model. Ideally, the fused model would be a better base model than any single finetuned model it was based on and better than the original pretrained model.
+
+Our main experiments assess which is the best base model for finetuning on a target task. Each experimental setting considers a family of target tasks (§3.1) and a set of available finetuned models (§3.2). We compare fusing to its alternatives (c.f. §3.3): starting from a pretrained model, or starting from a model finetuned on another task (intertraining).
+
+It is debated whether pretraining on a similar task benefits the target task (Krishna et al., 2021; Rothe et al., 2021; Zhang et al., 2020; Ram et al., 2021). ***Aribandi et al. (2021) showed that families of related tasks correlate with how they improve under different multi-task pretraining scenarios. It is hence important to see what kinds of tasks are useful for fusing and whether fusing models with specific traits are more beneficial.

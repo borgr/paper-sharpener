@@ -61,6 +61,8 @@ skills/recommendation-letter/references/letter-guide.md  the letter tips (above 
 skills/recommendation-letter/references/letter-types.md  what each genre and call expects
 skills/recommendation-letter/references/sources.md       the evidence, and how far it was checked
 skills/recommendation-letter/tools/letter_check.py       the deterministic cues
+skills/deslop/SKILL.md                          hollow sentences and AI tics in draft prose
+skills/deslop/eval/                             its test set, blind held-out set and results
 ```
 
 The guide is one file. `skills/writing-assistant/references/writing-guide.md` and
