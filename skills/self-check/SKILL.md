@@ -147,6 +147,9 @@ regenerate the rules instead of memorising them.
 
 ## What this does not do
 
+It does not clean model-drafted prose of hollow sentences and AI tics. That is
+[deslop](https://github.com/borgr/deslop), which edits while this only queries.
+
 It does not judge whether the research is sound, and it does not check structure — whether
 the argument exists and in what order is a different and more expensive pass.
 
