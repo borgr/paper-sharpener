@@ -30,9 +30,9 @@ Improves your academic writing at any granularity — from a single sentence to 
 
 ### 📨 Recommendation Letter
 
-Writes, revises and retargets recommendation and evaluation letters: admission, fellowships, postdoc and faculty jobs, tenure and external review. It works top-down, the way committees read: genre and call first, then the verdict and how believable its rank is, then the evidence, then what dilutes it, then sentences. Each finding says what is wrong, why it matters to the reader (with the evidence behind it), and a suggested rewrite; typos are fixed directly and listed. The tips come from letter-writing guides, committee testimony, and empirical studies of letters and their outcomes, critiques included.
+Writes, revises and retargets recommendation and evaluation letters (admission, fellowships, postdoc and faculty jobs, tenure and external review) and grant letters of support or collaboration (NSF, NIH, DFG, BSF). It plans the letter from the career stage and from how the writer knows the candidate, since each stage is carried by a different unit: observations, one research episode, the candidate's own agenda, or the field's criteria. It works top-down, the way committees read: genre and call first, then the verdict and how believable its rank is, then the evidence, then what dilutes it, then sentences. Each finding says what is wrong, why it matters to the reader (with the evidence behind it), and a suggested rewrite; typos are fixed directly and listed. The tips come from letter-writing guides, committee testimony, and empirical studies of letters and their outcomes, critiques included.
 
-> **Try:** *"improve this recommendation letter"* · *"write a letter for my student from these notes"* · *"adapt this letter for the Rothschild call"* · *"I don't know this student well, should I write?"*
+> **Try:** *"improve this recommendation letter"* · *"write a letter for my student from these notes"* · *"adapt this letter for the Rothschild call"* · *"draft a letter of collaboration for this NSF proposal"* · *"I don't know this student well, should I write?"*
 
 ---
 
