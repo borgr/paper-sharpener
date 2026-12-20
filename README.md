@@ -28,6 +28,8 @@ Improves your academic writing at any granularity — from a single sentence to 
 
 > **Try:** *"improve this paragraph"* · *"rewrite this section"* · *"check my writing"* · *"make this sentence stronger"*
 
+For text a language model drafted, which needs cleaning more than teaching, see [deslop](https://github.com/borgr/deslop).
+
 ### 📨 Recommendation Letter
 
 Writes, revises and retargets recommendation and evaluation letters (admission, fellowships, postdoc and faculty jobs, tenure and external review) and grant letters of support or collaboration (NSF, NIH, DFG, BSF). It plans the letter from the career stage and from how the writer knows the candidate, since each stage is carried by a different unit: observations, one research episode, the candidate's own agenda, or the field's criteria. It works top-down, the way committees read: genre and call first, then the verdict and how believable its rank is, then the evidence, then what dilutes it, then sentences. Each finding says what is wrong, why it matters to the reader (with the evidence behind it), and a suggested rewrite; typos are fixed directly and listed. The tips come from letter-writing guides, committee testimony, and empirical studies of letters and their outcomes, critiques included.
