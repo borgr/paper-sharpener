@@ -4,9 +4,9 @@ Contributions are welcome, and the writing guide in particular is meant to keep 
 
 One fact decides most of what follows. Everything in this repository is read by an agent and
 never by a person. The human-facing version of these tips is the
-[community guide](https://docs.google.com/document/d/14Wax8M5w8F_8miDlYJ9-I6wqpelxlXjCEUbkNzNMqqE/edit?usp=sharing),
+[community guide](https://borgr.github.io/academic-writing/),
 and `skills/paper-review/references/writing-guide.md` is its port for a model that has to act on
-each entry. Good advice that a model cannot execute belongs in the Doc and not here.
+each entry. Good advice that a model cannot execute belongs in the [human guide](https://github.com/borgr/academic-writing) and not here.
 
 ## What an entry needs
 

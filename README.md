@@ -4,7 +4,7 @@
 
 > Agentic skills for [Claude Code](https://docs.anthropic.com/en/docs/claude-code) that help you write better academic papers — review simulation, writing improvement, and revision assistance.
 
-These aren't just prompts. The skills are built on a comprehensive [academic writing guide](https://docs.google.com/document/d/14Wax8M5w8F_8miDlYJ9-I6wqpelxlXjCEUbkNzNMqqE/edit?usp=sharing) — a community-maintained document compiled by [Leshem Choshen](https://github.com/borgr) covering everything from sentence-level craft (stress control, nominalization, parallelism) to paper structure, figure design, LaTeX tips, and rebuttal strategy. The skills encode this knowledge into structured, interactive workflows.
+These aren't just prompts. The skills are built on a comprehensive [academic writing guide](https://borgr.github.io/academic-writing/) — a community-maintained guide compiled by [Leshem Choshen](https://github.com/borgr) covering everything from sentence-level craft (stress control, nominalization, parallelism) to paper structure, figure design, LaTeX tips, and rebuttal strategy. The skills encode this knowledge into structured, interactive workflows.
 
 ---
 
@@ -24,7 +24,7 @@ Simulates a full multi-reviewer academic paper review. The paper is first checke
 
 ### ✍️ Writing Assistant
 
-Improves your academic writing at any granularity — from a single sentence to a full section. Analyzes text against writing principles (sentence strength, stress control, precision, parallelism, etc.) and proposes rewrites with cited reasoning. The tips are based on the [ever-growing guide](https://docs.google.com/document/d/14Wax8M5w8F_8miDlYJ9-I6wqpelxlXjCEUbkNzNMqqE/edit?usp=sharing).
+Improves your academic writing at any granularity — from a single sentence to a full section. Analyzes text against writing principles (sentence strength, stress control, precision, parallelism, etc.) and proposes rewrites with cited reasoning. The tips are based on the [ever-growing guide](https://borgr.github.io/academic-writing/).
 
 > **Try:** *"improve this paragraph"* · *"rewrite this section"* · *"check my writing"* · *"make this sentence stronger"*
 
